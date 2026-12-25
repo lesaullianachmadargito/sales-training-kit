@@ -1,0 +1,295 @@
+{
+ "keterampilan": [
+  {
+   "keterampilan": "Menjawab keberatan harga",
+   "tim": "Sales",
+   "tes": 59.0,
+   "praktik": 46.0,
+   "standar": 75,
+   "data_cabang": "Diskon disebut dalam 5 menit pertama",
+   "hasil": 44.0,
+   "sasaran": 15,
+   "satuan": "%",
+   "sebab_lain": null,
+   "orang": 96,
+   "di_bawah": 96,
+   "keputusan": "Kelas dan latihan"
+  },
+  {
+   "keterampilan": "Menggali kebutuhan",
+   "tim": "Sales",
+   "tes": 74.0,
+   "praktik": 46.0,
+   "standar": 75,
+   "data_cabang": "Pertanyaan terbuka per percakapan",
+   "hasil": 1.6,
+   "sasaran": 5,
+   "satuan": "kali",
+   "sebab_lain": null,
+   "orang": 96,
+   "di_bawah": 94,
+   "keputusan": "Latihan dan pendampingan"
+  },
+  {
+   "keterampilan": "Mengajak uji kendara",
+   "tim": "Sales",
+   "tes": 81.0,
+   "praktik": 74.0,
+   "standar": 75,
+   "data_cabang": "Pengunjung yang uji kendara",
+   "hasil": 19.0,
+   "sasaran": 35,
+   "satuan": "%",
+   "sebab_lain": "Hanya satu mobil uji untuk tiap cabang, terpakai 4 jam sehari untuk antar surat",
+   "orang": 96,
+   "di_bawah": 53,
+   "keputusan": "Perbaiki cara kerja"
+  },
+  {
+   "keterampilan": "Menindaklanjuti calon pembeli",
+   "tim": "Sales",
+   "tes": 83.0,
+   "praktik": 77.0,
+   "standar": 75,
+   "data_cabang": "Dihubungi lagi dalam 24 jam",
+   "hasil": 38.0,
+   "sasaran": 90,
+   "satuan": "%",
+   "sebab_lain": "Daftar calon pembeli dibagi pukul 17.00, saat tim sales sudah pulang",
+   "orang": 96,
+   "di_bawah": 39,
+   "keputusan": "Perbaiki cara kerja"
+  },
+  {
+   "keterampilan": "Membuka percakapan",
+   "tim": "Sales",
+   "tes": 83.0,
+   "praktik": 79.0,
+   "standar": 75,
+   "data_cabang": "Pengunjung yang mau duduk dan bicara",
+   "hasil": 71.0,
+   "sasaran": 70,
+   "satuan": "%",
+   "sebab_lain": null,
+   "orang": 96,
+   "di_bawah": 33,
+   "keputusan": "Sudah baik"
+  },
+  {
+   "keterampilan": "Menjelaskan produk",
+   "tim": "Sales",
+   "tes": 84.0,
+   "praktik": 79.0,
+   "standar": 75,
+   "data_cabang": "Penjelasan produk yang benar",
+   "hasil": 88.0,
+   "sasaran": 85,
+   "satuan": "%",
+   "sebab_lain": null,
+   "orang": 96,
+   "di_bawah": 29,
+   "keputusan": "Sudah baik"
+  },
+  {
+   "keterampilan": "Memeriksa kelengkapan berkas",
+   "tim": "Administrasi",
+   "tes": 59.0,
+   "praktik": 56.0,
+   "standar": 80,
+   "data_cabang": "Berkas yang kembali karena kurang",
+   "hasil": 23.0,
+   "sasaran": 5,
+   "satuan": "%",
+   "sebab_lain": null,
+   "orang": 24,
+   "di_bawah": 22,
+   "keputusan": "Kelas dan latihan"
+  },
+  {
+   "keterampilan": "Memberi kabar ke pembeli",
+   "tim": "Administrasi",
+   "tes": 81.0,
+   "praktik": 57.0,
+   "standar": 80,
+   "data_cabang": "Pembeli yang menelepon menanyakan status",
+   "hasil": 41.0,
+   "sasaran": 15,
+   "satuan": "%",
+   "sebab_lain": null,
+   "orang": 24,
+   "di_bawah": 23,
+   "keputusan": "Latihan dan pendampingan"
+  },
+  {
+   "keterampilan": "Menerima keluhan",
+   "tim": "Administrasi",
+   "tes": 80.0,
+   "praktik": 79.0,
+   "standar": 80,
+   "data_cabang": "Keluhan selesai dalam 3 hari",
+   "hasil": 84.0,
+   "sasaran": 80,
+   "satuan": "%",
+   "sebab_lain": null,
+   "orang": 24,
+   "di_bawah": 12,
+   "keputusan": "Sudah baik"
+  },
+  {
+   "keterampilan": "Memasukkan data pesanan",
+   "tim": "Administrasi",
+   "tes": 88.0,
+   "praktik": 84.0,
+   "standar": 80,
+   "data_cabang": "Pesanan dengan salah ketik",
+   "hasil": 14.0,
+   "sasaran": 3,
+   "satuan": "%",
+   "sebab_lain": "Data yang sama diketik di tiga formulir",
+   "orang": 24,
+   "di_bawah": 8,
+   "keputusan": "Perbaiki cara kerja"
+  }
+ ],
+ "cabang": [
+  {
+   "cabang": "Surabaya Barat",
+   "gali": 25.0,
+   "harga": 33.0,
+   "berkas": 32.0,
+   "kabar": 34.0
+  },
+  {
+   "cabang": "Surabaya Timur",
+   "gali": 41.0,
+   "harga": 45.0,
+   "berkas": 75.0,
+   "kabar": 74.0
+  },
+  {
+   "cabang": "Banyuwangi",
+   "gali": 45.0,
+   "harga": 46.0,
+   "berkas": 61.0,
+   "kabar": 58.0
+  },
+  {
+   "cabang": "Jember",
+   "gali": 45.0,
+   "harga": 45.0,
+   "berkas": 59.0,
+   "kabar": 46.0
+  },
+  {
+   "cabang": "Bojonegoro",
+   "gali": 45.0,
+   "harga": 43.0,
+   "berkas": 52.0,
+   "kabar": 54.0
+  },
+  {
+   "cabang": "Gresik",
+   "gali": 47.0,
+   "harga": 53.0,
+   "berkas": 63.0,
+   "kabar": 60.0
+  },
+  {
+   "cabang": "Sidoarjo",
+   "gali": 48.0,
+   "harga": 47.0,
+   "berkas": 50.0,
+   "kabar": 57.0
+  },
+  {
+   "cabang": "Madiun",
+   "gali": 48.0,
+   "harga": 53.0,
+   "berkas": 54.0,
+   "kabar": 71.0
+  },
+  {
+   "cabang": "Mojokerto",
+   "gali": 50.0,
+   "harga": 37.0,
+   "berkas": 55.0,
+   "kabar": 63.0
+  },
+  {
+   "cabang": "Kediri",
+   "gali": 52.0,
+   "harga": 45.0,
+   "berkas": 44.0,
+   "kabar": 44.0
+  },
+  {
+   "cabang": "Probolinggo",
+   "gali": 54.0,
+   "harga": 49.0,
+   "berkas": 51.0,
+   "kabar": 67.0
+  },
+  {
+   "cabang": "Malang",
+   "gali": 57.0,
+   "harga": 55.0,
+   "berkas": 75.0,
+   "kabar": 59.0
+  }
+ ],
+ "uji": [
+  {
+   "kelompok": "Ikut kelas",
+   "masa": "Sebelum",
+   "orang": 24,
+   "percakapan": 1440,
+   "tanya": 1.5493055555555555,
+   "diskon": 0.45694444444444443,
+   "beli": 0.10625
+  },
+  {
+   "kelompok": "Ikut kelas",
+   "masa": "8 minggu sesudah",
+   "orang": 24,
+   "percakapan": 1440,
+   "tanya": 4.230555555555555,
+   "diskon": 0.21180555555555555,
+   "beli": 0.14583333333333334
+  },
+  {
+   "kelompok": "Pembanding",
+   "masa": "Sebelum",
+   "orang": 24,
+   "percakapan": 1440,
+   "tanya": 1.6270833333333334,
+   "diskon": 0.4444444444444444,
+   "beli": 0.09861111111111111
+  },
+  {
+   "kelompok": "Pembanding",
+   "masa": "8 minggu sesudah",
+   "orang": 24,
+   "percakapan": 1440,
+   "tanya": 1.8111111111111111,
+   "diskon": 0.4270833333333333,
+   "beli": 0.10486111111111111
+  }
+ ],
+ "masa": [
+  {
+   "masa": "di bawah 1 tahun",
+   "orang": 9,
+   "praktik": 41.7
+  },
+  {
+   "masa": "1 sampai 4 tahun",
+   "orang": 59,
+   "praktik": 44.3
+  },
+  {
+   "masa": "lebih dari 4 tahun",
+   "orang": 28,
+   "praktik": 52.4
+  }
+ ]
+}

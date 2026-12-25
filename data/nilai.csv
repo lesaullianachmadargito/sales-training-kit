@@ -1,0 +1,673 @@
+karyawan,cabang,tim,keterampilan,tes,praktik
+K001,Surabaya Barat,Sales,Membuka percakapan,83,78
+K001,Surabaya Barat,Sales,Menggali kebutuhan,93,20
+K001,Surabaya Barat,Sales,Menjelaskan produk,91,64
+K001,Surabaya Barat,Sales,Mengajak uji kendara,80,75
+K001,Surabaya Barat,Sales,Menjawab keberatan harga,60,34
+K001,Surabaya Barat,Sales,Menindaklanjuti calon pembeli,97,60
+K002,Surabaya Barat,Sales,Membuka percakapan,85,58
+K002,Surabaya Barat,Sales,Menggali kebutuhan,72,17
+K002,Surabaya Barat,Sales,Menjelaskan produk,71,66
+K002,Surabaya Barat,Sales,Mengajak uji kendara,84,58
+K002,Surabaya Barat,Sales,Menjawab keberatan harga,64,32
+K002,Surabaya Barat,Sales,Menindaklanjuti calon pembeli,84,69
+K003,Surabaya Barat,Sales,Membuka percakapan,92,58
+K003,Surabaya Barat,Sales,Menggali kebutuhan,76,23
+K003,Surabaya Barat,Sales,Menjelaskan produk,95,73
+K003,Surabaya Barat,Sales,Mengajak uji kendara,82,63
+K003,Surabaya Barat,Sales,Menjawab keberatan harga,72,48
+K003,Surabaya Barat,Sales,Menindaklanjuti calon pembeli,76,68
+K004,Surabaya Barat,Sales,Membuka percakapan,74,57
+K004,Surabaya Barat,Sales,Menggali kebutuhan,61,13
+K004,Surabaya Barat,Sales,Menjelaskan produk,100,74
+K004,Surabaya Barat,Sales,Mengajak uji kendara,77,49
+K004,Surabaya Barat,Sales,Menjawab keberatan harga,53,24
+K004,Surabaya Barat,Sales,Menindaklanjuti calon pembeli,73,57
+K005,Surabaya Barat,Sales,Membuka percakapan,85,46
+K005,Surabaya Barat,Sales,Menggali kebutuhan,63,23
+K005,Surabaya Barat,Sales,Menjelaskan produk,79,50
+K005,Surabaya Barat,Sales,Mengajak uji kendara,67,47
+K005,Surabaya Barat,Sales,Menjawab keberatan harga,50,24
+K005,Surabaya Barat,Sales,Menindaklanjuti calon pembeli,69,53
+K006,Surabaya Barat,Sales,Membuka percakapan,89,70
+K006,Surabaya Barat,Sales,Menggali kebutuhan,60,44
+K006,Surabaya Barat,Sales,Menjelaskan produk,81,66
+K006,Surabaya Barat,Sales,Mengajak uji kendara,83,57
+K006,Surabaya Barat,Sales,Menjawab keberatan harga,51,38
+K006,Surabaya Barat,Sales,Menindaklanjuti calon pembeli,77,55
+K007,Surabaya Barat,Sales,Membuka percakapan,87,53
+K007,Surabaya Barat,Sales,Menggali kebutuhan,78,42
+K007,Surabaya Barat,Sales,Menjelaskan produk,93,71
+K007,Surabaya Barat,Sales,Mengajak uji kendara,72,82
+K007,Surabaya Barat,Sales,Menjawab keberatan harga,63,43
+K007,Surabaya Barat,Sales,Menindaklanjuti calon pembeli,79,63
+K008,Surabaya Barat,Sales,Membuka percakapan,80,67
+K008,Surabaya Barat,Sales,Menggali kebutuhan,78,18
+K008,Surabaya Barat,Sales,Menjelaskan produk,95,56
+K008,Surabaya Barat,Sales,Mengajak uji kendara,76,56
+K008,Surabaya Barat,Sales,Menjawab keberatan harga,60,22
+K008,Surabaya Barat,Sales,Menindaklanjuti calon pembeli,79,68
+K009,Surabaya Barat,Administrasi,Memeriksa kelengkapan berkas,58,43
+K009,Surabaya Barat,Administrasi,Memasukkan data pesanan,80,60
+K009,Surabaya Barat,Administrasi,Memberi kabar ke pembeli,80,20
+K009,Surabaya Barat,Administrasi,Menerima keluhan,69,58
+K010,Surabaya Barat,Administrasi,Memeriksa kelengkapan berkas,71,21
+K010,Surabaya Barat,Administrasi,Memasukkan data pesanan,92,64
+K010,Surabaya Barat,Administrasi,Memberi kabar ke pembeli,69,47
+K010,Surabaya Barat,Administrasi,Menerima keluhan,83,49
+K011,Surabaya Timur,Sales,Membuka percakapan,82,61
+K011,Surabaya Timur,Sales,Menggali kebutuhan,65,39
+K011,Surabaya Timur,Sales,Menjelaskan produk,92,100
+K011,Surabaya Timur,Sales,Mengajak uji kendara,75,73
+K011,Surabaya Timur,Sales,Menjawab keberatan harga,77,43
+K011,Surabaya Timur,Sales,Menindaklanjuti calon pembeli,94,72
+K012,Surabaya Timur,Sales,Membuka percakapan,82,100
+K012,Surabaya Timur,Sales,Menggali kebutuhan,75,49
+K012,Surabaya Timur,Sales,Menjelaskan produk,91,81
+K012,Surabaya Timur,Sales,Mengajak uji kendara,94,89
+K012,Surabaya Timur,Sales,Menjawab keberatan harga,61,56
+K012,Surabaya Timur,Sales,Menindaklanjuti calon pembeli,84,72
+K013,Surabaya Timur,Sales,Membuka percakapan,87,71
+K013,Surabaya Timur,Sales,Menggali kebutuhan,79,28
+K013,Surabaya Timur,Sales,Menjelaskan produk,80,77
+K013,Surabaya Timur,Sales,Mengajak uji kendara,85,71
+K013,Surabaya Timur,Sales,Menjawab keberatan harga,67,42
+K013,Surabaya Timur,Sales,Menindaklanjuti calon pembeli,85,81
+K014,Surabaya Timur,Sales,Membuka percakapan,67,70
+K014,Surabaya Timur,Sales,Menggali kebutuhan,54,35
+K014,Surabaya Timur,Sales,Menjelaskan produk,75,65
+K014,Surabaya Timur,Sales,Mengajak uji kendara,89,58
+K014,Surabaya Timur,Sales,Menjawab keberatan harga,66,32
+K014,Surabaya Timur,Sales,Menindaklanjuti calon pembeli,85,69
+K015,Surabaya Timur,Sales,Membuka percakapan,100,79
+K015,Surabaya Timur,Sales,Menggali kebutuhan,87,48
+K015,Surabaya Timur,Sales,Menjelaskan produk,100,77
+K015,Surabaya Timur,Sales,Mengajak uji kendara,81,70
+K015,Surabaya Timur,Sales,Menjawab keberatan harga,49,47
+K015,Surabaya Timur,Sales,Menindaklanjuti calon pembeli,97,75
+K016,Surabaya Timur,Sales,Membuka percakapan,77,95
+K016,Surabaya Timur,Sales,Menggali kebutuhan,72,44
+K016,Surabaya Timur,Sales,Menjelaskan produk,97,95
+K016,Surabaya Timur,Sales,Mengajak uji kendara,100,74
+K016,Surabaya Timur,Sales,Menjawab keberatan harga,59,56
+K016,Surabaya Timur,Sales,Menindaklanjuti calon pembeli,83,86
+K017,Surabaya Timur,Sales,Membuka percakapan,85,91
+K017,Surabaya Timur,Sales,Menggali kebutuhan,96,47
+K017,Surabaya Timur,Sales,Menjelaskan produk,78,76
+K017,Surabaya Timur,Sales,Mengajak uji kendara,76,70
+K017,Surabaya Timur,Sales,Menjawab keberatan harga,69,37
+K017,Surabaya Timur,Sales,Menindaklanjuti calon pembeli,95,79
+K018,Surabaya Timur,Sales,Membuka percakapan,79,80
+K018,Surabaya Timur,Sales,Menggali kebutuhan,63,39
+K018,Surabaya Timur,Sales,Menjelaskan produk,74,62
+K018,Surabaya Timur,Sales,Mengajak uji kendara,65,81
+K018,Surabaya Timur,Sales,Menjawab keberatan harga,49,44
+K018,Surabaya Timur,Sales,Menindaklanjuti calon pembeli,98,63
+K019,Surabaya Timur,Administrasi,Memeriksa kelengkapan berkas,52,67
+K019,Surabaya Timur,Administrasi,Memasukkan data pesanan,78,62
+K019,Surabaya Timur,Administrasi,Memberi kabar ke pembeli,88,72
+K019,Surabaya Timur,Administrasi,Menerima keluhan,73,74
+K020,Surabaya Timur,Administrasi,Memeriksa kelengkapan berkas,67,83
+K020,Surabaya Timur,Administrasi,Memasukkan data pesanan,80,95
+K020,Surabaya Timur,Administrasi,Memberi kabar ke pembeli,100,76
+K020,Surabaya Timur,Administrasi,Menerima keluhan,79,98
+K021,Sidoarjo,Sales,Membuka percakapan,80,84
+K021,Sidoarjo,Sales,Menggali kebutuhan,67,51
+K021,Sidoarjo,Sales,Menjelaskan produk,74,80
+K021,Sidoarjo,Sales,Mengajak uji kendara,77,88
+K021,Sidoarjo,Sales,Menjawab keberatan harga,54,57
+K021,Sidoarjo,Sales,Menindaklanjuti calon pembeli,92,69
+K022,Sidoarjo,Sales,Membuka percakapan,77,86
+K022,Sidoarjo,Sales,Menggali kebutuhan,69,53
+K022,Sidoarjo,Sales,Menjelaskan produk,86,95
+K022,Sidoarjo,Sales,Mengajak uji kendara,94,85
+K022,Sidoarjo,Sales,Menjawab keberatan harga,69,49
+K022,Sidoarjo,Sales,Menindaklanjuti calon pembeli,88,97
+K023,Sidoarjo,Sales,Membuka percakapan,96,72
+K023,Sidoarjo,Sales,Menggali kebutuhan,75,48
+K023,Sidoarjo,Sales,Menjelaskan produk,95,65
+K023,Sidoarjo,Sales,Mengajak uji kendara,65,62
+K023,Sidoarjo,Sales,Menjawab keberatan harga,46,51
+K023,Sidoarjo,Sales,Menindaklanjuti calon pembeli,78,74
+K024,Sidoarjo,Sales,Membuka percakapan,86,92
+K024,Sidoarjo,Sales,Menggali kebutuhan,56,47
+K024,Sidoarjo,Sales,Menjelaskan produk,100,86
+K024,Sidoarjo,Sales,Mengajak uji kendara,91,97
+K024,Sidoarjo,Sales,Menjawab keberatan harga,71,46
+K024,Sidoarjo,Sales,Menindaklanjuti calon pembeli,79,90
+K025,Sidoarjo,Sales,Membuka percakapan,80,86
+K025,Sidoarjo,Sales,Menggali kebutuhan,88,45
+K025,Sidoarjo,Sales,Menjelaskan produk,77,72
+K025,Sidoarjo,Sales,Mengajak uji kendara,100,78
+K025,Sidoarjo,Sales,Menjawab keberatan harga,52,51
+K025,Sidoarjo,Sales,Menindaklanjuti calon pembeli,87,70
+K026,Sidoarjo,Sales,Membuka percakapan,75,76
+K026,Sidoarjo,Sales,Menggali kebutuhan,88,45
+K026,Sidoarjo,Sales,Menjelaskan produk,92,80
+K026,Sidoarjo,Sales,Mengajak uji kendara,71,78
+K026,Sidoarjo,Sales,Menjawab keberatan harga,61,30
+K026,Sidoarjo,Sales,Menindaklanjuti calon pembeli,93,86
+K027,Sidoarjo,Sales,Membuka percakapan,79,58
+K027,Sidoarjo,Sales,Menggali kebutuhan,70,46
+K027,Sidoarjo,Sales,Menjelaskan produk,90,68
+K027,Sidoarjo,Sales,Mengajak uji kendara,97,72
+K027,Sidoarjo,Sales,Menjawab keberatan harga,57,30
+K027,Sidoarjo,Sales,Menindaklanjuti calon pembeli,77,75
+K028,Sidoarjo,Sales,Membuka percakapan,92,76
+K028,Sidoarjo,Sales,Menggali kebutuhan,70,48
+K028,Sidoarjo,Sales,Menjelaskan produk,67,74
+K028,Sidoarjo,Sales,Mengajak uji kendara,78,74
+K028,Sidoarjo,Sales,Menjawab keberatan harga,56,62
+K028,Sidoarjo,Sales,Menindaklanjuti calon pembeli,75,67
+K029,Sidoarjo,Administrasi,Memeriksa kelengkapan berkas,61,59
+K029,Sidoarjo,Administrasi,Memasukkan data pesanan,89,100
+K029,Sidoarjo,Administrasi,Memberi kabar ke pembeli,93,59
+K029,Sidoarjo,Administrasi,Menerima keluhan,81,81
+K030,Sidoarjo,Administrasi,Memeriksa kelengkapan berkas,59,41
+K030,Sidoarjo,Administrasi,Memasukkan data pesanan,95,77
+K030,Sidoarjo,Administrasi,Memberi kabar ke pembeli,83,55
+K030,Sidoarjo,Administrasi,Menerima keluhan,76,65
+K031,Gresik,Sales,Membuka percakapan,85,79
+K031,Gresik,Sales,Menggali kebutuhan,68,46
+K031,Gresik,Sales,Menjelaskan produk,87,94
+K031,Gresik,Sales,Mengajak uji kendara,95,66
+K031,Gresik,Sales,Menjawab keberatan harga,53,34
+K031,Gresik,Sales,Menindaklanjuti calon pembeli,93,99
+K032,Gresik,Sales,Membuka percakapan,91,99
+K032,Gresik,Sales,Menggali kebutuhan,95,47
+K032,Gresik,Sales,Menjelaskan produk,93,93
+K032,Gresik,Sales,Mengajak uji kendara,87,66
+K032,Gresik,Sales,Menjawab keberatan harga,65,61
+K032,Gresik,Sales,Menindaklanjuti calon pembeli,86,86
+K033,Gresik,Sales,Membuka percakapan,66,80
+K033,Gresik,Sales,Menggali kebutuhan,68,49
+K033,Gresik,Sales,Menjelaskan produk,92,78
+K033,Gresik,Sales,Mengajak uji kendara,78,80
+K033,Gresik,Sales,Menjawab keberatan harga,42,53
+K033,Gresik,Sales,Menindaklanjuti calon pembeli,87,72
+K034,Gresik,Sales,Membuka percakapan,87,76
+K034,Gresik,Sales,Menggali kebutuhan,69,46
+K034,Gresik,Sales,Menjelaskan produk,97,69
+K034,Gresik,Sales,Mengajak uji kendara,97,85
+K034,Gresik,Sales,Menjawab keberatan harga,61,39
+K034,Gresik,Sales,Menindaklanjuti calon pembeli,77,96
+K035,Gresik,Sales,Membuka percakapan,72,72
+K035,Gresik,Sales,Menggali kebutuhan,82,39
+K035,Gresik,Sales,Menjelaskan produk,70,75
+K035,Gresik,Sales,Mengajak uji kendara,78,78
+K035,Gresik,Sales,Menjawab keberatan harga,67,52
+K035,Gresik,Sales,Menindaklanjuti calon pembeli,80,68
+K036,Gresik,Sales,Membuka percakapan,96,91
+K036,Gresik,Sales,Menggali kebutuhan,72,58
+K036,Gresik,Sales,Menjelaskan produk,100,99
+K036,Gresik,Sales,Mengajak uji kendara,80,99
+K036,Gresik,Sales,Menjawab keberatan harga,61,66
+K036,Gresik,Sales,Menindaklanjuti calon pembeli,83,81
+K037,Gresik,Sales,Membuka percakapan,80,70
+K037,Gresik,Sales,Menggali kebutuhan,66,49
+K037,Gresik,Sales,Menjelaskan produk,93,70
+K037,Gresik,Sales,Mengajak uji kendara,67,74
+K037,Gresik,Sales,Menjawab keberatan harga,50,69
+K037,Gresik,Sales,Menindaklanjuti calon pembeli,78,79
+K038,Gresik,Sales,Membuka percakapan,59,61
+K038,Gresik,Sales,Menggali kebutuhan,66,44
+K038,Gresik,Sales,Menjelaskan produk,74,63
+K038,Gresik,Sales,Mengajak uji kendara,72,74
+K038,Gresik,Sales,Menjawab keberatan harga,42,47
+K038,Gresik,Sales,Menindaklanjuti calon pembeli,100,59
+K039,Gresik,Administrasi,Memeriksa kelengkapan berkas,57,65
+K039,Gresik,Administrasi,Memasukkan data pesanan,79,100
+K039,Gresik,Administrasi,Memberi kabar ke pembeli,79,71
+K039,Gresik,Administrasi,Menerima keluhan,73,71
+K040,Gresik,Administrasi,Memeriksa kelengkapan berkas,52,61
+K040,Gresik,Administrasi,Memasukkan data pesanan,92,99
+K040,Gresik,Administrasi,Memberi kabar ke pembeli,84,48
+K040,Gresik,Administrasi,Menerima keluhan,68,79
+K041,Mojokerto,Sales,Membuka percakapan,89,77
+K041,Mojokerto,Sales,Menggali kebutuhan,76,44
+K041,Mojokerto,Sales,Menjelaskan produk,92,79
+K041,Mojokerto,Sales,Mengajak uji kendara,69,67
+K041,Mojokerto,Sales,Menjawab keberatan harga,55,19
+K041,Mojokerto,Sales,Menindaklanjuti calon pembeli,70,70
+K042,Mojokerto,Sales,Membuka percakapan,87,67
+K042,Mojokerto,Sales,Menggali kebutuhan,84,50
+K042,Mojokerto,Sales,Menjelaskan produk,69,81
+K042,Mojokerto,Sales,Mengajak uji kendara,77,82
+K042,Mojokerto,Sales,Menjawab keberatan harga,41,36
+K042,Mojokerto,Sales,Menindaklanjuti calon pembeli,84,77
+K043,Mojokerto,Sales,Membuka percakapan,83,79
+K043,Mojokerto,Sales,Menggali kebutuhan,73,53
+K043,Mojokerto,Sales,Menjelaskan produk,71,65
+K043,Mojokerto,Sales,Mengajak uji kendara,90,83
+K043,Mojokerto,Sales,Menjawab keberatan harga,60,44
+K043,Mojokerto,Sales,Menindaklanjuti calon pembeli,90,83
+K044,Mojokerto,Sales,Membuka percakapan,88,93
+K044,Mojokerto,Sales,Menggali kebutuhan,75,39
+K044,Mojokerto,Sales,Menjelaskan produk,86,80
+K044,Mojokerto,Sales,Mengajak uji kendara,98,67
+K044,Mojokerto,Sales,Menjawab keberatan harga,65,46
+K044,Mojokerto,Sales,Menindaklanjuti calon pembeli,67,65
+K045,Mojokerto,Sales,Membuka percakapan,90,62
+K045,Mojokerto,Sales,Menggali kebutuhan,80,59
+K045,Mojokerto,Sales,Menjelaskan produk,84,76
+K045,Mojokerto,Sales,Mengajak uji kendara,80,84
+K045,Mojokerto,Sales,Menjawab keberatan harga,70,38
+K045,Mojokerto,Sales,Menindaklanjuti calon pembeli,100,70
+K046,Mojokerto,Sales,Membuka percakapan,85,89
+K046,Mojokerto,Sales,Menggali kebutuhan,67,60
+K046,Mojokerto,Sales,Menjelaskan produk,82,80
+K046,Mojokerto,Sales,Mengajak uji kendara,75,80
+K046,Mojokerto,Sales,Menjawab keberatan harga,58,52
+K046,Mojokerto,Sales,Menindaklanjuti calon pembeli,86,76
+K047,Mojokerto,Sales,Membuka percakapan,79,62
+K047,Mojokerto,Sales,Menggali kebutuhan,75,34
+K047,Mojokerto,Sales,Menjelaskan produk,77,81
+K047,Mojokerto,Sales,Mengajak uji kendara,68,64
+K047,Mojokerto,Sales,Menjawab keberatan harga,55,25
+K047,Mojokerto,Sales,Menindaklanjuti calon pembeli,77,54
+K048,Mojokerto,Sales,Membuka percakapan,80,68
+K048,Mojokerto,Sales,Menggali kebutuhan,83,60
+K048,Mojokerto,Sales,Menjelaskan produk,86,82
+K048,Mojokerto,Sales,Mengajak uji kendara,94,71
+K048,Mojokerto,Sales,Menjawab keberatan harga,56,32
+K048,Mojokerto,Sales,Menindaklanjuti calon pembeli,72,75
+K049,Mojokerto,Administrasi,Memeriksa kelengkapan berkas,64,43
+K049,Mojokerto,Administrasi,Memasukkan data pesanan,88,70
+K049,Mojokerto,Administrasi,Memberi kabar ke pembeli,79,46
+K049,Mojokerto,Administrasi,Menerima keluhan,74,84
+K050,Mojokerto,Administrasi,Memeriksa kelengkapan berkas,74,67
+K050,Mojokerto,Administrasi,Memasukkan data pesanan,89,98
+K050,Mojokerto,Administrasi,Memberi kabar ke pembeli,86,80
+K050,Mojokerto,Administrasi,Menerima keluhan,85,87
+K051,Malang,Sales,Membuka percakapan,94,86
+K051,Malang,Sales,Menggali kebutuhan,81,76
+K051,Malang,Sales,Menjelaskan produk,99,100
+K051,Malang,Sales,Mengajak uji kendara,81,93
+K051,Malang,Sales,Menjawab keberatan harga,71,71
+K051,Malang,Sales,Menindaklanjuti calon pembeli,98,88
+K052,Malang,Sales,Membuka percakapan,100,100
+K052,Malang,Sales,Menggali kebutuhan,70,58
+K052,Malang,Sales,Menjelaskan produk,91,80
+K052,Malang,Sales,Mengajak uji kendara,86,98
+K052,Malang,Sales,Menjawab keberatan harga,71,56
+K052,Malang,Sales,Menindaklanjuti calon pembeli,79,100
+K053,Malang,Sales,Membuka percakapan,83,94
+K053,Malang,Sales,Menggali kebutuhan,67,60
+K053,Malang,Sales,Menjelaskan produk,100,91
+K053,Malang,Sales,Mengajak uji kendara,78,100
+K053,Malang,Sales,Menjawab keberatan harga,63,42
+K053,Malang,Sales,Menindaklanjuti calon pembeli,72,85
+K054,Malang,Sales,Membuka percakapan,69,92
+K054,Malang,Sales,Menggali kebutuhan,88,47
+K054,Malang,Sales,Menjelaskan produk,80,73
+K054,Malang,Sales,Mengajak uji kendara,75,75
+K054,Malang,Sales,Menjawab keberatan harga,77,41
+K054,Malang,Sales,Menindaklanjuti calon pembeli,76,74
+K055,Malang,Sales,Membuka percakapan,71,77
+K055,Malang,Sales,Menggali kebutuhan,79,33
+K055,Malang,Sales,Menjelaskan produk,72,95
+K055,Malang,Sales,Mengajak uji kendara,81,80
+K055,Malang,Sales,Menjawab keberatan harga,67,51
+K055,Malang,Sales,Menindaklanjuti calon pembeli,75,87
+K056,Malang,Sales,Membuka percakapan,78,87
+K056,Malang,Sales,Menggali kebutuhan,62,41
+K056,Malang,Sales,Menjelaskan produk,80,100
+K056,Malang,Sales,Mengajak uji kendara,78,66
+K056,Malang,Sales,Menjawab keberatan harga,46,64
+K056,Malang,Sales,Menindaklanjuti calon pembeli,84,83
+K057,Malang,Sales,Membuka percakapan,92,91
+K057,Malang,Sales,Menggali kebutuhan,80,83
+K057,Malang,Sales,Menjelaskan produk,85,87
+K057,Malang,Sales,Mengajak uji kendara,83,78
+K057,Malang,Sales,Menjawab keberatan harga,60,55
+K057,Malang,Sales,Menindaklanjuti calon pembeli,73,88
+K058,Malang,Sales,Membuka percakapan,95,87
+K058,Malang,Sales,Menggali kebutuhan,62,58
+K058,Malang,Sales,Menjelaskan produk,86,79
+K058,Malang,Sales,Mengajak uji kendara,100,83
+K058,Malang,Sales,Menjawab keberatan harga,65,57
+K058,Malang,Sales,Menindaklanjuti calon pembeli,84,98
+K059,Malang,Administrasi,Memeriksa kelengkapan berkas,66,89
+K059,Malang,Administrasi,Memasukkan data pesanan,89,91
+K059,Malang,Administrasi,Memberi kabar ke pembeli,87,65
+K059,Malang,Administrasi,Menerima keluhan,81,98
+K060,Malang,Administrasi,Memeriksa kelengkapan berkas,54,61
+K060,Malang,Administrasi,Memasukkan data pesanan,100,100
+K060,Malang,Administrasi,Memberi kabar ke pembeli,68,53
+K060,Malang,Administrasi,Menerima keluhan,81,94
+K061,Kediri,Sales,Membuka percakapan,69,95
+K061,Kediri,Sales,Menggali kebutuhan,91,52
+K061,Kediri,Sales,Menjelaskan produk,82,75
+K061,Kediri,Sales,Mengajak uji kendara,63,78
+K061,Kediri,Sales,Menjawab keberatan harga,43,39
+K061,Kediri,Sales,Menindaklanjuti calon pembeli,84,88
+K062,Kediri,Sales,Membuka percakapan,74,92
+K062,Kediri,Sales,Menggali kebutuhan,74,63
+K062,Kediri,Sales,Menjelaskan produk,65,78
+K062,Kediri,Sales,Mengajak uji kendara,92,92
+K062,Kediri,Sales,Menjawab keberatan harga,52,33
+K062,Kediri,Sales,Menindaklanjuti calon pembeli,75,90
+K063,Kediri,Sales,Membuka percakapan,84,82
+K063,Kediri,Sales,Menggali kebutuhan,77,40
+K063,Kediri,Sales,Menjelaskan produk,94,90
+K063,Kediri,Sales,Mengajak uji kendara,79,78
+K063,Kediri,Sales,Menjawab keberatan harga,70,59
+K063,Kediri,Sales,Menindaklanjuti calon pembeli,85,78
+K064,Kediri,Sales,Membuka percakapan,65,89
+K064,Kediri,Sales,Menggali kebutuhan,78,74
+K064,Kediri,Sales,Menjelaskan produk,83,89
+K064,Kediri,Sales,Mengajak uji kendara,69,74
+K064,Kediri,Sales,Menjawab keberatan harga,61,45
+K064,Kediri,Sales,Menindaklanjuti calon pembeli,86,100
+K065,Kediri,Sales,Membuka percakapan,68,90
+K065,Kediri,Sales,Menggali kebutuhan,55,49
+K065,Kediri,Sales,Menjelaskan produk,88,86
+K065,Kediri,Sales,Mengajak uji kendara,75,68
+K065,Kediri,Sales,Menjawab keberatan harga,48,47
+K065,Kediri,Sales,Menindaklanjuti calon pembeli,75,62
+K066,Kediri,Sales,Membuka percakapan,78,82
+K066,Kediri,Sales,Menggali kebutuhan,71,60
+K066,Kediri,Sales,Menjelaskan produk,74,58
+K066,Kediri,Sales,Mengajak uji kendara,74,74
+K066,Kediri,Sales,Menjawab keberatan harga,60,41
+K066,Kediri,Sales,Menindaklanjuti calon pembeli,75,64
+K067,Kediri,Sales,Membuka percakapan,88,77
+K067,Kediri,Sales,Menggali kebutuhan,70,37
+K067,Kediri,Sales,Menjelaskan produk,80,90
+K067,Kediri,Sales,Mengajak uji kendara,81,71
+K067,Kediri,Sales,Menjawab keberatan harga,64,42
+K067,Kediri,Sales,Menindaklanjuti calon pembeli,71,63
+K068,Kediri,Sales,Membuka percakapan,82,80
+K068,Kediri,Sales,Menggali kebutuhan,79,43
+K068,Kediri,Sales,Menjelaskan produk,67,99
+K068,Kediri,Sales,Mengajak uji kendara,76,79
+K068,Kediri,Sales,Menjawab keberatan harga,55,52
+K068,Kediri,Sales,Menindaklanjuti calon pembeli,100,82
+K069,Kediri,Administrasi,Memeriksa kelengkapan berkas,57,51
+K069,Kediri,Administrasi,Memasukkan data pesanan,100,78
+K069,Kediri,Administrasi,Memberi kabar ke pembeli,87,36
+K069,Kediri,Administrasi,Menerima keluhan,69,94
+K070,Kediri,Administrasi,Memeriksa kelengkapan berkas,67,37
+K070,Kediri,Administrasi,Memasukkan data pesanan,85,85
+K070,Kediri,Administrasi,Memberi kabar ke pembeli,78,51
+K070,Kediri,Administrasi,Menerima keluhan,63,89
+K071,Madiun,Sales,Membuka percakapan,87,87
+K071,Madiun,Sales,Menggali kebutuhan,82,50
+K071,Madiun,Sales,Menjelaskan produk,80,75
+K071,Madiun,Sales,Mengajak uji kendara,100,68
+K071,Madiun,Sales,Menjawab keberatan harga,56,48
+K071,Madiun,Sales,Menindaklanjuti calon pembeli,82,83
+K072,Madiun,Sales,Membuka percakapan,93,97
+K072,Madiun,Sales,Menggali kebutuhan,64,53
+K072,Madiun,Sales,Menjelaskan produk,78,100
+K072,Madiun,Sales,Mengajak uji kendara,85,86
+K072,Madiun,Sales,Menjawab keberatan harga,79,69
+K072,Madiun,Sales,Menindaklanjuti calon pembeli,95,86
+K073,Madiun,Sales,Membuka percakapan,82,81
+K073,Madiun,Sales,Menggali kebutuhan,81,49
+K073,Madiun,Sales,Menjelaskan produk,73,82
+K073,Madiun,Sales,Mengajak uji kendara,87,71
+K073,Madiun,Sales,Menjawab keberatan harga,70,65
+K073,Madiun,Sales,Menindaklanjuti calon pembeli,88,70
+K074,Madiun,Sales,Membuka percakapan,76,88
+K074,Madiun,Sales,Menggali kebutuhan,89,46
+K074,Madiun,Sales,Menjelaskan produk,90,81
+K074,Madiun,Sales,Mengajak uji kendara,79,76
+K074,Madiun,Sales,Menjawab keberatan harga,45,49
+K074,Madiun,Sales,Menindaklanjuti calon pembeli,88,76
+K075,Madiun,Sales,Membuka percakapan,97,69
+K075,Madiun,Sales,Menggali kebutuhan,69,37
+K075,Madiun,Sales,Menjelaskan produk,78,69
+K075,Madiun,Sales,Mengajak uji kendara,77,55
+K075,Madiun,Sales,Menjawab keberatan harga,54,50
+K075,Madiun,Sales,Menindaklanjuti calon pembeli,84,71
+K076,Madiun,Sales,Membuka percakapan,88,74
+K076,Madiun,Sales,Menggali kebutuhan,76,53
+K076,Madiun,Sales,Menjelaskan produk,99,84
+K076,Madiun,Sales,Mengajak uji kendara,76,76
+K076,Madiun,Sales,Menjawab keberatan harga,47,45
+K076,Madiun,Sales,Menindaklanjuti calon pembeli,76,85
+K077,Madiun,Sales,Membuka percakapan,86,90
+K077,Madiun,Sales,Menggali kebutuhan,72,48
+K077,Madiun,Sales,Menjelaskan produk,82,88
+K077,Madiun,Sales,Mengajak uji kendara,89,68
+K077,Madiun,Sales,Menjawab keberatan harga,76,46
+K077,Madiun,Sales,Menindaklanjuti calon pembeli,70,79
+K078,Madiun,Sales,Membuka percakapan,97,73
+K078,Madiun,Sales,Menggali kebutuhan,82,45
+K078,Madiun,Sales,Menjelaskan produk,89,98
+K078,Madiun,Sales,Mengajak uji kendara,78,80
+K078,Madiun,Sales,Menjawab keberatan harga,63,48
+K078,Madiun,Sales,Menindaklanjuti calon pembeli,100,94
+K079,Madiun,Administrasi,Memeriksa kelengkapan berkas,61,53
+K079,Madiun,Administrasi,Memasukkan data pesanan,85,94
+K079,Madiun,Administrasi,Memberi kabar ke pembeli,94,79
+K079,Madiun,Administrasi,Menerima keluhan,93,98
+K080,Madiun,Administrasi,Memeriksa kelengkapan berkas,55,54
+K080,Madiun,Administrasi,Memasukkan data pesanan,88,90
+K080,Madiun,Administrasi,Memberi kabar ke pembeli,81,63
+K080,Madiun,Administrasi,Menerima keluhan,85,74
+K081,Bojonegoro,Sales,Membuka percakapan,83,85
+K081,Bojonegoro,Sales,Menggali kebutuhan,81,56
+K081,Bojonegoro,Sales,Menjelaskan produk,76,79
+K081,Bojonegoro,Sales,Mengajak uji kendara,97,74
+K081,Bojonegoro,Sales,Menjawab keberatan harga,60,41
+K081,Bojonegoro,Sales,Menindaklanjuti calon pembeli,62,66
+K082,Bojonegoro,Sales,Membuka percakapan,76,67
+K082,Bojonegoro,Sales,Menggali kebutuhan,65,51
+K082,Bojonegoro,Sales,Menjelaskan produk,79,66
+K082,Bojonegoro,Sales,Mengajak uji kendara,79,77
+K082,Bojonegoro,Sales,Menjawab keberatan harga,54,39
+K082,Bojonegoro,Sales,Menindaklanjuti calon pembeli,67,76
+K083,Bojonegoro,Sales,Membuka percakapan,97,92
+K083,Bojonegoro,Sales,Menggali kebutuhan,83,29
+K083,Bojonegoro,Sales,Menjelaskan produk,100,82
+K083,Bojonegoro,Sales,Mengajak uji kendara,71,66
+K083,Bojonegoro,Sales,Menjawab keberatan harga,75,29
+K083,Bojonegoro,Sales,Menindaklanjuti calon pembeli,93,55
+K084,Bojonegoro,Sales,Membuka percakapan,78,66
+K084,Bojonegoro,Sales,Menggali kebutuhan,42,45
+K084,Bojonegoro,Sales,Menjelaskan produk,66,94
+K084,Bojonegoro,Sales,Mengajak uji kendara,74,62
+K084,Bojonegoro,Sales,Menjawab keberatan harga,61,46
+K084,Bojonegoro,Sales,Menindaklanjuti calon pembeli,72,79
+K085,Bojonegoro,Sales,Membuka percakapan,89,78
+K085,Bojonegoro,Sales,Menggali kebutuhan,59,47
+K085,Bojonegoro,Sales,Menjelaskan produk,100,85
+K085,Bojonegoro,Sales,Mengajak uji kendara,88,69
+K085,Bojonegoro,Sales,Menjawab keberatan harga,75,39
+K085,Bojonegoro,Sales,Menindaklanjuti calon pembeli,83,66
+K086,Bojonegoro,Sales,Membuka percakapan,82,74
+K086,Bojonegoro,Sales,Menggali kebutuhan,80,47
+K086,Bojonegoro,Sales,Menjelaskan produk,84,90
+K086,Bojonegoro,Sales,Mengajak uji kendara,82,74
+K086,Bojonegoro,Sales,Menjawab keberatan harga,56,56
+K086,Bojonegoro,Sales,Menindaklanjuti calon pembeli,72,71
+K087,Bojonegoro,Sales,Membuka percakapan,88,72
+K087,Bojonegoro,Sales,Menggali kebutuhan,86,40
+K087,Bojonegoro,Sales,Menjelaskan produk,90,90
+K087,Bojonegoro,Sales,Mengajak uji kendara,98,73
+K087,Bojonegoro,Sales,Menjawab keberatan harga,53,44
+K087,Bojonegoro,Sales,Menindaklanjuti calon pembeli,81,82
+K088,Bojonegoro,Sales,Membuka percakapan,81,81
+K088,Bojonegoro,Sales,Menggali kebutuhan,66,47
+K088,Bojonegoro,Sales,Menjelaskan produk,73,57
+K088,Bojonegoro,Sales,Mengajak uji kendara,78,75
+K088,Bojonegoro,Sales,Menjawab keberatan harga,58,48
+K088,Bojonegoro,Sales,Menindaklanjuti calon pembeli,69,79
+K089,Bojonegoro,Administrasi,Memeriksa kelengkapan berkas,60,65
+K089,Bojonegoro,Administrasi,Memasukkan data pesanan,100,81
+K089,Bojonegoro,Administrasi,Memberi kabar ke pembeli,90,50
+K089,Bojonegoro,Administrasi,Menerima keluhan,65,74
+K090,Bojonegoro,Administrasi,Memeriksa kelengkapan berkas,42,39
+K090,Bojonegoro,Administrasi,Memasukkan data pesanan,84,81
+K090,Bojonegoro,Administrasi,Memberi kabar ke pembeli,90,58
+K090,Bojonegoro,Administrasi,Menerima keluhan,94,86
+K091,Probolinggo,Sales,Membuka percakapan,68,85
+K091,Probolinggo,Sales,Menggali kebutuhan,90,45
+K091,Probolinggo,Sales,Menjelaskan produk,86,83
+K091,Probolinggo,Sales,Mengajak uji kendara,77,73
+K091,Probolinggo,Sales,Menjawab keberatan harga,45,48
+K091,Probolinggo,Sales,Menindaklanjuti calon pembeli,100,55
+K092,Probolinggo,Sales,Membuka percakapan,71,83
+K092,Probolinggo,Sales,Menggali kebutuhan,73,57
+K092,Probolinggo,Sales,Menjelaskan produk,79,100
+K092,Probolinggo,Sales,Mengajak uji kendara,94,63
+K092,Probolinggo,Sales,Menjawab keberatan harga,60,29
+K092,Probolinggo,Sales,Menindaklanjuti calon pembeli,87,80
+K093,Probolinggo,Sales,Membuka percakapan,82,96
+K093,Probolinggo,Sales,Menggali kebutuhan,72,44
+K093,Probolinggo,Sales,Menjelaskan produk,82,88
+K093,Probolinggo,Sales,Mengajak uji kendara,76,82
+K093,Probolinggo,Sales,Menjawab keberatan harga,64,61
+K093,Probolinggo,Sales,Menindaklanjuti calon pembeli,87,94
+K094,Probolinggo,Sales,Membuka percakapan,95,95
+K094,Probolinggo,Sales,Menggali kebutuhan,78,60
+K094,Probolinggo,Sales,Menjelaskan produk,91,83
+K094,Probolinggo,Sales,Mengajak uji kendara,94,100
+K094,Probolinggo,Sales,Menjawab keberatan harga,60,48
+K094,Probolinggo,Sales,Menindaklanjuti calon pembeli,100,92
+K095,Probolinggo,Sales,Membuka percakapan,71,82
+K095,Probolinggo,Sales,Menggali kebutuhan,79,38
+K095,Probolinggo,Sales,Menjelaskan produk,82,76
+K095,Probolinggo,Sales,Mengajak uji kendara,71,79
+K095,Probolinggo,Sales,Menjawab keberatan harga,53,51
+K095,Probolinggo,Sales,Menindaklanjuti calon pembeli,88,81
+K096,Probolinggo,Sales,Membuka percakapan,76,83
+K096,Probolinggo,Sales,Menggali kebutuhan,69,74
+K096,Probolinggo,Sales,Menjelaskan produk,98,96
+K096,Probolinggo,Sales,Mengajak uji kendara,83,91
+K096,Probolinggo,Sales,Menjawab keberatan harga,49,51
+K096,Probolinggo,Sales,Menindaklanjuti calon pembeli,96,89
+K097,Probolinggo,Sales,Membuka percakapan,68,61
+K097,Probolinggo,Sales,Menggali kebutuhan,68,41
+K097,Probolinggo,Sales,Menjelaskan produk,78,76
+K097,Probolinggo,Sales,Mengajak uji kendara,79,65
+K097,Probolinggo,Sales,Menjawab keberatan harga,43,41
+K097,Probolinggo,Sales,Menindaklanjuti calon pembeli,83,71
+K098,Probolinggo,Sales,Membuka percakapan,62,65
+K098,Probolinggo,Sales,Menggali kebutuhan,74,69
+K098,Probolinggo,Sales,Menjelaskan produk,78,85
+K098,Probolinggo,Sales,Mengajak uji kendara,77,76
+K098,Probolinggo,Sales,Menjawab keberatan harga,60,64
+K098,Probolinggo,Sales,Menindaklanjuti calon pembeli,87,100
+K099,Probolinggo,Administrasi,Memeriksa kelengkapan berkas,58,60
+K099,Probolinggo,Administrasi,Memasukkan data pesanan,82,89
+K099,Probolinggo,Administrasi,Memberi kabar ke pembeli,93,64
+K099,Probolinggo,Administrasi,Menerima keluhan,100,75
+K100,Probolinggo,Administrasi,Memeriksa kelengkapan berkas,53,42
+K100,Probolinggo,Administrasi,Memasukkan data pesanan,86,72
+K100,Probolinggo,Administrasi,Memberi kabar ke pembeli,52,70
+K100,Probolinggo,Administrasi,Menerima keluhan,89,80
+K101,Jember,Sales,Membuka percakapan,83,81
+K101,Jember,Sales,Menggali kebutuhan,80,46
+K101,Jember,Sales,Menjelaskan produk,96,62
+K101,Jember,Sales,Mengajak uji kendara,83,58
+K101,Jember,Sales,Menjawab keberatan harga,70,44
+K101,Jember,Sales,Menindaklanjuti calon pembeli,90,83
+K102,Jember,Sales,Membuka percakapan,86,63
+K102,Jember,Sales,Menggali kebutuhan,71,29
+K102,Jember,Sales,Menjelaskan produk,93,91
+K102,Jember,Sales,Mengajak uji kendara,68,63
+K102,Jember,Sales,Menjawab keberatan harga,55,49
+K102,Jember,Sales,Menindaklanjuti calon pembeli,82,59
+K103,Jember,Sales,Membuka percakapan,88,77
+K103,Jember,Sales,Menggali kebutuhan,90,48
+K103,Jember,Sales,Menjelaskan produk,90,65
+K103,Jember,Sales,Mengajak uji kendara,94,74
+K103,Jember,Sales,Menjawab keberatan harga,58,67
+K103,Jember,Sales,Menindaklanjuti calon pembeli,68,75
+K104,Jember,Sales,Membuka percakapan,80,81
+K104,Jember,Sales,Menggali kebutuhan,80,57
+K104,Jember,Sales,Menjelaskan produk,99,83
+K104,Jember,Sales,Mengajak uji kendara,82,73
+K104,Jember,Sales,Menjawab keberatan harga,59,57
+K104,Jember,Sales,Menindaklanjuti calon pembeli,78,87
+K105,Jember,Sales,Membuka percakapan,69,83
+K105,Jember,Sales,Menggali kebutuhan,81,38
+K105,Jember,Sales,Menjelaskan produk,71,77
+K105,Jember,Sales,Mengajak uji kendara,82,89
+K105,Jember,Sales,Menjawab keberatan harga,55,37
+K105,Jember,Sales,Menindaklanjuti calon pembeli,74,70
+K106,Jember,Sales,Membuka percakapan,100,88
+K106,Jember,Sales,Menggali kebutuhan,72,49
+K106,Jember,Sales,Menjelaskan produk,86,53
+K106,Jember,Sales,Mengajak uji kendara,94,54
+K106,Jember,Sales,Menjawab keberatan harga,65,41
+K106,Jember,Sales,Menindaklanjuti calon pembeli,86,96
+K107,Jember,Sales,Membuka percakapan,81,71
+K107,Jember,Sales,Menggali kebutuhan,69,41
+K107,Jember,Sales,Menjelaskan produk,72,60
+K107,Jember,Sales,Mengajak uji kendara,75,62
+K107,Jember,Sales,Menjawab keberatan harga,53,31
+K107,Jember,Sales,Menindaklanjuti calon pembeli,83,77
+K108,Jember,Sales,Membuka percakapan,78,83
+K108,Jember,Sales,Menggali kebutuhan,65,54
+K108,Jember,Sales,Menjelaskan produk,78,80
+K108,Jember,Sales,Mengajak uji kendara,78,73
+K108,Jember,Sales,Menjawab keberatan harga,52,34
+K108,Jember,Sales,Menindaklanjuti calon pembeli,92,90
+K109,Jember,Administrasi,Memeriksa kelengkapan berkas,57,67
+K109,Jember,Administrasi,Memasukkan data pesanan,92,60
+K109,Jember,Administrasi,Memberi kabar ke pembeli,80,42
+K109,Jember,Administrasi,Menerima keluhan,67,66
+K110,Jember,Administrasi,Memeriksa kelengkapan berkas,47,50
+K110,Jember,Administrasi,Memasukkan data pesanan,76,89
+K110,Jember,Administrasi,Memberi kabar ke pembeli,75,50
+K110,Jember,Administrasi,Menerima keluhan,92,74
+K111,Banyuwangi,Sales,Membuka percakapan,84,86
+K111,Banyuwangi,Sales,Menggali kebutuhan,92,49
+K111,Banyuwangi,Sales,Menjelaskan produk,82,82
+K111,Banyuwangi,Sales,Mengajak uji kendara,81,83
+K111,Banyuwangi,Sales,Menjawab keberatan harga,54,45
+K111,Banyuwangi,Sales,Menindaklanjuti calon pembeli,80,75
+K112,Banyuwangi,Sales,Membuka percakapan,71,65
+K112,Banyuwangi,Sales,Menggali kebutuhan,61,29
+K112,Banyuwangi,Sales,Menjelaskan produk,78,89
+K112,Banyuwangi,Sales,Mengajak uji kendara,70,56
+K112,Banyuwangi,Sales,Menjawab keberatan harga,49,44
+K112,Banyuwangi,Sales,Menindaklanjuti calon pembeli,77,77
+K113,Banyuwangi,Sales,Membuka percakapan,68,69
+K113,Banyuwangi,Sales,Menggali kebutuhan,86,43
+K113,Banyuwangi,Sales,Menjelaskan produk,86,86
+K113,Banyuwangi,Sales,Mengajak uji kendara,75,63
+K113,Banyuwangi,Sales,Menjawab keberatan harga,75,43
+K113,Banyuwangi,Sales,Menindaklanjuti calon pembeli,86,88
+K114,Banyuwangi,Sales,Membuka percakapan,98,83
+K114,Banyuwangi,Sales,Menggali kebutuhan,79,66
+K114,Banyuwangi,Sales,Menjelaskan produk,86,85
+K114,Banyuwangi,Sales,Mengajak uji kendara,89,97
+K114,Banyuwangi,Sales,Menjawab keberatan harga,61,66
+K114,Banyuwangi,Sales,Menindaklanjuti calon pembeli,98,70
+K115,Banyuwangi,Sales,Membuka percakapan,78,82
+K115,Banyuwangi,Sales,Menggali kebutuhan,63,40
+K115,Banyuwangi,Sales,Menjelaskan produk,82,75
+K115,Banyuwangi,Sales,Mengajak uji kendara,77,64
+K115,Banyuwangi,Sales,Menjawab keberatan harga,71,43
+K115,Banyuwangi,Sales,Menindaklanjuti calon pembeli,87,77
+K116,Banyuwangi,Sales,Membuka percakapan,92,66
+K116,Banyuwangi,Sales,Menggali kebutuhan,69,50
+K116,Banyuwangi,Sales,Menjelaskan produk,100,64
+K116,Banyuwangi,Sales,Mengajak uji kendara,66,80
+K116,Banyuwangi,Sales,Menjawab keberatan harga,69,47
+K116,Banyuwangi,Sales,Menindaklanjuti calon pembeli,97,67
+K117,Banyuwangi,Sales,Membuka percakapan,96,76
+K117,Banyuwangi,Sales,Menggali kebutuhan,81,46
+K117,Banyuwangi,Sales,Menjelaskan produk,66,69
+K117,Banyuwangi,Sales,Mengajak uji kendara,75,73
+K117,Banyuwangi,Sales,Menjawab keberatan harga,48,31
+K117,Banyuwangi,Sales,Menindaklanjuti calon pembeli,92,85
+K118,Banyuwangi,Sales,Membuka percakapan,100,77
+K118,Banyuwangi,Sales,Menggali kebutuhan,81,37
+K118,Banyuwangi,Sales,Menjelaskan produk,74,91
+K118,Banyuwangi,Sales,Mengajak uji kendara,80,68
+K118,Banyuwangi,Sales,Menjawab keberatan harga,56,52
+K118,Banyuwangi,Sales,Menindaklanjuti calon pembeli,81,84
+K119,Banyuwangi,Administrasi,Memeriksa kelengkapan berkas,57,52
+K119,Banyuwangi,Administrasi,Memasukkan data pesanan,86,84
+K119,Banyuwangi,Administrasi,Memberi kabar ke pembeli,59,57
+K119,Banyuwangi,Administrasi,Menerima keluhan,79,70
+K120,Banyuwangi,Administrasi,Memeriksa kelengkapan berkas,68,70
+K120,Banyuwangi,Administrasi,Memasukkan data pesanan,93,95
+K120,Banyuwangi,Administrasi,Memberi kabar ke pembeli,74,58
+K120,Banyuwangi,Administrasi,Menerima keluhan,99,81

@@ -1,0 +1,97 @@
+karyawan,cabang,kelompok,masa,percakapan,pertanyaan_terbuka,diskon_5_menit,membeli
+K021,Sidoarjo,Ikut kelas,Sebelum,60,80,27,7
+K021,Sidoarjo,Ikut kelas,8 minggu sesudah,60,254,16,9
+K022,Sidoarjo,Ikut kelas,Sebelum,60,94,22,3
+K022,Sidoarjo,Ikut kelas,8 minggu sesudah,60,294,13,13
+K023,Sidoarjo,Ikut kelas,Sebelum,60,110,24,7
+K023,Sidoarjo,Ikut kelas,8 minggu sesudah,60,246,12,13
+K024,Sidoarjo,Ikut kelas,Sebelum,60,99,32,7
+K024,Sidoarjo,Ikut kelas,8 minggu sesudah,60,216,15,5
+K025,Sidoarjo,Ikut kelas,Sebelum,60,68,31,4
+K025,Sidoarjo,Ikut kelas,8 minggu sesudah,60,247,15,9
+K026,Sidoarjo,Ikut kelas,Sebelum,60,116,23,4
+K026,Sidoarjo,Ikut kelas,8 minggu sesudah,60,281,14,8
+K027,Sidoarjo,Ikut kelas,Sebelum,60,91,21,11
+K027,Sidoarjo,Ikut kelas,8 minggu sesudah,60,304,14,7
+K028,Sidoarjo,Ikut kelas,Sebelum,60,87,26,5
+K028,Sidoarjo,Ikut kelas,8 minggu sesudah,60,221,15,8
+K031,Gresik,Pembanding,Sebelum,60,98,26,8
+K031,Gresik,Pembanding,8 minggu sesudah,60,113,24,6
+K032,Gresik,Pembanding,Sebelum,60,90,27,4
+K032,Gresik,Pembanding,8 minggu sesudah,60,96,28,7
+K033,Gresik,Pembanding,Sebelum,60,133,13,10
+K033,Gresik,Pembanding,8 minggu sesudah,60,121,19,8
+K034,Gresik,Pembanding,Sebelum,60,85,24,4
+K034,Gresik,Pembanding,8 minggu sesudah,60,96,24,8
+K035,Gresik,Pembanding,Sebelum,60,110,22,9
+K035,Gresik,Pembanding,8 minggu sesudah,60,116,24,6
+K036,Gresik,Pembanding,Sebelum,60,66,38,5
+K036,Gresik,Pembanding,8 minggu sesudah,60,82,33,6
+K037,Gresik,Pembanding,Sebelum,60,137,16,7
+K037,Gresik,Pembanding,8 minggu sesudah,60,138,17,6
+K038,Gresik,Pembanding,Sebelum,60,117,24,6
+K038,Gresik,Pembanding,8 minggu sesudah,60,154,19,8
+K051,Malang,Ikut kelas,Sebelum,60,92,26,8
+K051,Malang,Ikut kelas,8 minggu sesudah,60,299,10,12
+K052,Malang,Ikut kelas,Sebelum,60,91,31,10
+K052,Malang,Ikut kelas,8 minggu sesudah,60,281,10,15
+K053,Malang,Ikut kelas,Sebelum,60,114,22,6
+K053,Malang,Ikut kelas,8 minggu sesudah,60,274,7,8
+K054,Malang,Ikut kelas,Sebelum,60,85,42,5
+K054,Malang,Ikut kelas,8 minggu sesudah,60,206,18,4
+K055,Malang,Ikut kelas,Sebelum,60,110,32,8
+K055,Malang,Ikut kelas,8 minggu sesudah,60,232,16,3
+K056,Malang,Ikut kelas,Sebelum,60,120,21,4
+K056,Malang,Ikut kelas,8 minggu sesudah,60,274,12,8
+K057,Malang,Ikut kelas,Sebelum,60,105,24,5
+K057,Malang,Ikut kelas,8 minggu sesudah,60,316,9,13
+K058,Malang,Ikut kelas,Sebelum,60,52,39,3
+K058,Malang,Ikut kelas,8 minggu sesudah,60,121,16,9
+K061,Kediri,Pembanding,Sebelum,60,122,32,4
+K061,Kediri,Pembanding,8 minggu sesudah,60,108,28,6
+K062,Kediri,Pembanding,Sebelum,60,92,37,8
+K062,Kediri,Pembanding,8 minggu sesudah,60,96,23,5
+K063,Kediri,Pembanding,Sebelum,60,69,28,5
+K063,Kediri,Pembanding,8 minggu sesudah,60,91,30,9
+K064,Kediri,Pembanding,Sebelum,60,97,27,9
+K064,Kediri,Pembanding,8 minggu sesudah,60,107,31,7
+K065,Kediri,Pembanding,Sebelum,60,95,22,7
+K065,Kediri,Pembanding,8 minggu sesudah,60,112,23,6
+K066,Kediri,Pembanding,Sebelum,60,80,30,1
+K066,Kediri,Pembanding,8 minggu sesudah,60,70,38,9
+K067,Kediri,Pembanding,Sebelum,60,82,29,5
+K067,Kediri,Pembanding,8 minggu sesudah,60,90,31,5
+K068,Kediri,Pembanding,Sebelum,60,87,26,3
+K068,Kediri,Pembanding,8 minggu sesudah,60,111,25,11
+K091,Probolinggo,Pembanding,Sebelum,60,113,31,7
+K091,Probolinggo,Pembanding,8 minggu sesudah,60,123,25,4
+K092,Probolinggo,Pembanding,Sebelum,60,96,27,6
+K092,Probolinggo,Pembanding,8 minggu sesudah,60,87,29,2
+K093,Probolinggo,Pembanding,Sebelum,60,90,29,6
+K093,Probolinggo,Pembanding,8 minggu sesudah,60,111,24,4
+K094,Probolinggo,Pembanding,Sebelum,60,96,25,6
+K094,Probolinggo,Pembanding,8 minggu sesudah,60,119,19,3
+K095,Probolinggo,Pembanding,Sebelum,60,92,29,9
+K095,Probolinggo,Pembanding,8 minggu sesudah,60,129,23,8
+K096,Probolinggo,Pembanding,Sebelum,60,76,30,6
+K096,Probolinggo,Pembanding,8 minggu sesudah,60,105,28,4
+K097,Probolinggo,Pembanding,Sebelum,60,104,28,4
+K097,Probolinggo,Pembanding,8 minggu sesudah,60,101,26,5
+K098,Probolinggo,Pembanding,Sebelum,60,116,20,3
+K098,Probolinggo,Pembanding,8 minggu sesudah,60,132,24,8
+K101,Jember,Ikut kelas,Sebelum,60,75,32,6
+K101,Jember,Ikut kelas,8 minggu sesudah,60,213,14,7
+K102,Jember,Ikut kelas,Sebelum,60,113,26,2
+K102,Jember,Ikut kelas,8 minggu sesudah,60,297,9,6
+K103,Jember,Ikut kelas,Sebelum,60,68,28,7
+K103,Jember,Ikut kelas,8 minggu sesudah,60,231,13,3
+K104,Jember,Ikut kelas,Sebelum,60,91,21,5
+K104,Jember,Ikut kelas,8 minggu sesudah,60,220,8,12
+K105,Jember,Ikut kelas,Sebelum,60,104,23,12
+K105,Jember,Ikut kelas,8 minggu sesudah,60,281,11,8
+K106,Jember,Ikut kelas,Sebelum,60,100,30,8
+K106,Jember,Ikut kelas,8 minggu sesudah,60,267,14,11
+K107,Jember,Ikut kelas,Sebelum,60,88,29,7
+K107,Jember,Ikut kelas,8 minggu sesudah,60,264,6,9
+K108,Jember,Ikut kelas,Sebelum,60,78,26,9
+K108,Jember,Ikut kelas,8 minggu sesudah,60,253,18,10

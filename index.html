@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tanya dulu, baru tawarkan: perangkat kelas untuk tim sales dan administrasi</title>
+<meta name="description" content="Analisis kebutuhan pelatihan 120 orang, kelas satu hari, panduan fasilitator, latihan percakapan, dan evaluasi dengan kelompok pembanding. Data fiktif.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="atas"><div class="isi">
+  <div class="buka"><h1>Tanya dulu, baru tawarkan</h1><p class="lead">Kelas satu hari untuk 96 sales dan 24 administrasi di 12 cabang Jawa Timur. Tim sales sudah tahu cara bertanya: nilai tes mereka 74. Saat diamati di depan pembeli, nilainya 46. Perusahaan dan datanya fiktif.</p></div>
+  <div class="main-peran"><div class="kepala"><b>Bu Ratna, usaha katering</b><span id="langkah"></span></div><div id="obrol" aria-live="polite"></div><div id="pilih"></div></div>
+</div></section>
+<main>
+<section id="kebutuhan">
+  <h2>Empat keterampilan perlu dilatih. Tiga lainnya terhambat cara kerja</h2>
+  <div class="kolom"><p class="lead">Kelas tidak akan menolong bila daftar calon pembeli baru dibagikan pukul 17.00, atau bila mobil uji dipakai mengantar surat.</p><p>Saya membandingkan tiga hal untuk tiap keterampilan: nilai tes, nilai saat diamati di cabang, dan hasil di cabang. Bila orangnya mampu tetapi hasilnya rendah, yang diperbaiki adalah cara kerjanya.</p></div>
+  <div class="gulir"><table id="tkt"></table></div>
+</section>
+<section id="cabang">
+  <h2>Mulai dari Surabaya Barat</h2>
+  <div class="dua"><div><p class="lead">Rata-rata menggali kebutuhan di cabang ini 25 dari 100, paling rendah dari 12 cabang.</p><p>Masa kerja juga berpengaruh. Orang yang bekerja kurang dari satu tahun mendapat nilai 42, sedangkan yang lebih dari empat tahun 52. Selisihnya kecil, jadi pengalaman saja tidak cukup untuk mencapai standar 75.</p></div><div class="gulir"><table id="tcab"></table></div></div>
+</section>
+<section id="kelas">
+  <h2>Lebih dari separuh waktu kelas dipakai untuk latihan</h2>
+  <p class="lead">Penjelasan hanya 10 menit. Peserta berperan sebagai sales, pembeli, dan pengamat secara bergantian, lalu dinilai pada latihan ketiga.</p>
+  <div class="gulir"><div id="hari"></div></div>
+  <div class="lembar"><figure><a href="files/panduan-fasilitator.pdf"><img src="img/panduan.jpg" alt="Halaman jadwal pagi dari panduan fasilitator" width="700" height="990"></a><figcaption><a href="files/panduan-fasilitator.pdf">Panduan fasilitator</a>, 4 halaman: jadwal per menit, kalimat pembuka, tata ruang, kartu pembeli, dan rencana evaluasi</figcaption></figure><figure><a href="files/lembar-peserta.pdf"><img src="img/lembar.jpg" alt="Kartu tanya dari lembar peserta" width="700" height="990"></a><figcaption><a href="files/lembar-peserta.pdf">Lembar peserta</a>, 3 halaman: kartu tanya, lembar pengamat, dan lembar kerja administrasi</figcaption></figure><figure class="salindia"><a href="files/slide-tanya-dulu.pdf"><img src="img/slide-1.jpg" alt="Slide ajakan mengubah pertanyaan tertutup menjadi terbuka" width="960" height="540"></a><img src="img/slide-2.jpg" alt="Slide latihan peran dengan tiga kursi" width="960" height="540"><figcaption>12 slide dengan catatan trainer: <a href="files/slide-tanya-dulu.pptx">PowerPoint</a> atau <a href="files/slide-tanya-dulu.pdf">PDF</a></figcaption></figure></div>
+</section>
+<section id="hasil">
+  <h2>Cara bertanya berubah. Penjualan belum bisa dipastikan</h2>
+  <div class="kolom"><p class="lead">24 orang ikut kelas, 24 orang di cabang lain menjadi pembanding. Keduanya diamati sebelum kelas dan delapan minggu sesudahnya.</p><p>Pembelian naik 3,3 poin lebih tinggi daripada pembanding, tetapi rentang ketidakpastiannya masih menyentuh nol. Saya akan melaporkannya sebagai tanda baik, bukan sebagai bukti, dan meneruskan pengukuran sampai semua gelombang selesai.</p></div>
+  <div id="uji" class="tiga"></div>
+</section>
+<section id="jalan" class="kolom">
+  <div><h2>Rencana sepuluh pekan</h2><p class="lead">Sembilan kelas, 23 hari trainer, dan Rp43,5 juta. Itu sekitar Rp362 ribu per orang.</p><p>Pekan pertama untuk mengamati, pekan kedua sampai kelima untuk kelas, pekan keenam sampai kesembilan untuk pendampingan 15 menit oleh supervisor, dan pekan kesepuluh untuk pengamatan ulang.</p></div>
+  <div><h2>Tiga perbaikan di luar kelas</h2><ol><li>Bagikan daftar calon pembeli dua kali sehari, pukul 09.00 dan 13.00.</li><li>Jangan pakai mobil uji untuk mengantar surat. Cukup pindahkan pengantaran ke sepeda motor cabang.</li><li>Satukan tiga formulir pesanan supaya data hanya diketik satu kali.</li></ol></div>
+</section>
+<section id="berkas" class="kolom">
+  <div><h2>Berkas</h2><ul><li><a href="files/buku-kerja-pelatihan.xlsx">Buku kerja pelatihan</a>: kebutuhan, cabang, jadwal, biaya, nilai latihan, dan hasil; 179 rumus</li><li><a href="data/nilai.csv">Nilai 120 orang</a> dan <a href="data/uji_coba.csv">data uji coba</a></li><li><a href="sql/angka.sql">Kueri SQL</a> untuk angka di halaman ini</li><li><a href="https://github.com/lesaullianachmadargito/sales-training-kit">Kode sumber</a></li></ul></div>
+  <div><h2>Batasan</h2><p>Nilai, hasil cabang, dan uji coba dibuat dengan simulasi. Kelas ini masih berupa rancangan. Isinya saya susun dari pengalaman mengajar praktikum di kampus: beri contoh singkat, biarkan peserta mencoba, lalu beri umpan balik dari yang terlihat.</p><p>Les' Aullian Achmad Argito, Desember 2026. <a href="https://lesaullianachmadargito.github.io/">Portofolio lain</a></p></div>
+</section>
+</main>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

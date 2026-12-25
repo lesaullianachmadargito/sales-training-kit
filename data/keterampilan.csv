@@ -1,0 +1,11 @@
+keterampilan,tim,standar,data_cabang,hasil,sasaran,satuan,sebab_lain
+Membuka percakapan,Sales,75,Pengunjung yang mau duduk dan bicara,71,70,%,
+Menggali kebutuhan,Sales,75,Pertanyaan terbuka per percakapan,1.6,5,kali,
+Menjelaskan produk,Sales,75,Penjelasan produk yang benar,88,85,%,
+Mengajak uji kendara,Sales,75,Pengunjung yang uji kendara,19,35,%,"Hanya satu mobil uji untuk tiap cabang, terpakai 4 jam sehari untuk antar surat"
+Menjawab keberatan harga,Sales,75,Diskon disebut dalam 5 menit pertama,44,15,%,
+Menindaklanjuti calon pembeli,Sales,75,Dihubungi lagi dalam 24 jam,38,90,%,"Daftar calon pembeli dibagi pukul 17.00, saat tim sales sudah pulang"
+Memeriksa kelengkapan berkas,Administrasi,80,Berkas yang kembali karena kurang,23,5,%,
+Memasukkan data pesanan,Administrasi,80,Pesanan dengan salah ketik,14,3,%,Data yang sama diketik di tiga formulir
+Memberi kabar ke pembeli,Administrasi,80,Pembeli yang menelepon menanyakan status,41,15,%,
+Menerima keluhan,Administrasi,80,Keluhan selesai dalam 3 hari,84,80,%,

@@ -1,0 +1,121 @@
+karyawan,cabang,tim,masa_kerja_tahun
+K001,Surabaya Barat,Sales,1.4
+K002,Surabaya Barat,Sales,4.4
+K003,Surabaya Barat,Sales,3.5
+K004,Surabaya Barat,Sales,4.7
+K005,Surabaya Barat,Sales,2.0
+K006,Surabaya Barat,Sales,3.7
+K007,Surabaya Barat,Sales,1.7
+K008,Surabaya Barat,Sales,1.1
+K009,Surabaya Barat,Administrasi,1.1
+K010,Surabaya Barat,Administrasi,1.7
+K011,Surabaya Timur,Sales,1.8
+K012,Surabaya Timur,Sales,2.6
+K013,Surabaya Timur,Sales,5.1
+K014,Surabaya Timur,Sales,2.6
+K015,Surabaya Timur,Sales,2.1
+K016,Surabaya Timur,Sales,5.0
+K017,Surabaya Timur,Sales,3.9
+K018,Surabaya Timur,Sales,2.5
+K019,Surabaya Timur,Administrasi,1.7
+K020,Surabaya Timur,Administrasi,5.5
+K021,Sidoarjo,Sales,0.5
+K022,Sidoarjo,Sales,1.3
+K023,Sidoarjo,Sales,0.6
+K024,Sidoarjo,Sales,6.2
+K025,Sidoarjo,Sales,2.7
+K026,Sidoarjo,Sales,8.5
+K027,Sidoarjo,Sales,1.7
+K028,Sidoarjo,Sales,5.2
+K029,Sidoarjo,Administrasi,9.2
+K030,Sidoarjo,Administrasi,2.0
+K031,Gresik,Sales,2.8
+K032,Gresik,Sales,2.2
+K033,Gresik,Sales,5.6
+K034,Gresik,Sales,2.4
+K035,Gresik,Sales,1.3
+K036,Gresik,Sales,1.2
+K037,Gresik,Sales,1.9
+K038,Gresik,Sales,3.6
+K039,Gresik,Administrasi,4.7
+K040,Gresik,Administrasi,1.4
+K041,Mojokerto,Sales,0.9
+K042,Mojokerto,Sales,3.9
+K043,Mojokerto,Sales,9.7
+K044,Mojokerto,Sales,1.3
+K045,Mojokerto,Sales,8.6
+K046,Mojokerto,Sales,12.3
+K047,Mojokerto,Sales,2.2
+K048,Mojokerto,Sales,4.9
+K049,Mojokerto,Administrasi,2.6
+K050,Mojokerto,Administrasi,2.5
+K051,Malang,Sales,5.7
+K052,Malang,Sales,14.4
+K053,Malang,Sales,9.9
+K054,Malang,Sales,2.0
+K055,Malang,Sales,0.5
+K056,Malang,Sales,3.1
+K057,Malang,Sales,13.0
+K058,Malang,Sales,1.8
+K059,Malang,Administrasi,3.2
+K060,Malang,Administrasi,15.5
+K061,Kediri,Sales,2.3
+K062,Kediri,Sales,4.3
+K063,Kediri,Sales,3.0
+K064,Kediri,Sales,5.5
+K065,Kediri,Sales,4.4
+K066,Kediri,Sales,2.1
+K067,Kediri,Sales,3.0
+K068,Kediri,Sales,3.9
+K069,Kediri,Administrasi,2.2
+K070,Kediri,Administrasi,3.1
+K071,Madiun,Sales,2.9
+K072,Madiun,Sales,4.6
+K073,Madiun,Sales,2.2
+K074,Madiun,Sales,3.9
+K075,Madiun,Sales,3.3
+K076,Madiun,Sales,1.9
+K077,Madiun,Sales,2.0
+K078,Madiun,Sales,1.1
+K079,Madiun,Administrasi,2.8
+K080,Madiun,Administrasi,4.5
+K081,Bojonegoro,Sales,1.2
+K082,Bojonegoro,Sales,5.2
+K083,Bojonegoro,Sales,0.3
+K084,Bojonegoro,Sales,2.5
+K085,Bojonegoro,Sales,3.1
+K086,Bojonegoro,Sales,6.7
+K087,Bojonegoro,Sales,0.5
+K088,Bojonegoro,Sales,3.4
+K089,Bojonegoro,Administrasi,5.3
+K090,Bojonegoro,Administrasi,3.3
+K091,Probolinggo,Sales,1.5
+K092,Probolinggo,Sales,2.7
+K093,Probolinggo,Sales,2.2
+K094,Probolinggo,Sales,1.7
+K095,Probolinggo,Sales,1.4
+K096,Probolinggo,Sales,8.2
+K097,Probolinggo,Sales,0.9
+K098,Probolinggo,Sales,12.0
+K099,Probolinggo,Administrasi,1.1
+K100,Probolinggo,Administrasi,1.7
+K101,Jember,Sales,1.7
+K102,Jember,Sales,5.9
+K103,Jember,Sales,2.9
+K104,Jember,Sales,2.5
+K105,Jember,Sales,9.5
+K106,Jember,Sales,0.8
+K107,Jember,Sales,2.1
+K108,Jember,Sales,7.3
+K109,Jember,Administrasi,3.4
+K110,Jember,Administrasi,0.6
+K111,Banyuwangi,Sales,2.7
+K112,Banyuwangi,Sales,2.7
+K113,Banyuwangi,Sales,2.8
+K114,Banyuwangi,Sales,11.2
+K115,Banyuwangi,Sales,0.4
+K116,Banyuwangi,Sales,1.8
+K117,Banyuwangi,Sales,1.4
+K118,Banyuwangi,Sales,2.2
+K119,Banyuwangi,Administrasi,1.1
+K120,Banyuwangi,Administrasi,7.9
